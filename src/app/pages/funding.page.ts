@@ -43,7 +43,7 @@ import { TabsComponent, TabComponent } from '../components/tabs';
             label="Amount to Deposit"
             type="number"
             placeholder="Enter amount"
-            required
+            [required]="true"
           />
 
           <app-card>
@@ -53,8 +53,8 @@ import { TabsComponent, TabComponent } from '../components/tabs';
           </app-card>
 
           <div class="flex gap-3">
-            <app-button variant="primary" size="md" fullWidth>Continue</app-button>
-            <app-button variant="outline" size="md" fullWidth>Cancel</app-button>
+            <app-button variant="primary" size="md" [fullWidth]="true">Continue</app-button>
+            <app-button variant="outline" size="md" [fullWidth]="true">Cancel</app-button>
           </div>
         </div>
       </app-tab>
@@ -86,7 +86,7 @@ import { TabsComponent, TabComponent } from '../components/tabs';
             label="Amount to Withdraw"
             type="number"
             placeholder="Enter amount"
-            required
+            [required]="true"
             helper="Available balance: $1,250.00"
           />
 
@@ -104,8 +104,8 @@ import { TabsComponent, TabComponent } from '../components/tabs';
           </app-card>
 
           <div class="flex gap-3">
-            <app-button variant="primary" size="md" fullWidth>Confirm Withdrawal</app-button>
-            <app-button variant="outline" size="md" fullWidth>Cancel</app-button>
+            <app-button variant="primary" size="md" [fullWidth]="true">Confirm Withdrawal</app-button>
+            <app-button variant="outline" size="md" [fullWidth]="true">Cancel</app-button>
           </div>
         </div>
       </app-tab>
@@ -121,7 +121,7 @@ import { TabsComponent, TabComponent } from '../components/tabs';
             label="Deposit Amount"
             type="number"
             placeholder="$100"
-            required
+            [required]="true"
           />
 
           <div>
@@ -141,8 +141,8 @@ import { TabsComponent, TabComponent } from '../components/tabs';
           </app-card>
 
           <div class="flex gap-3">
-            <app-button variant="primary" size="md" fullWidth>Set Up Recurring</app-button>
-            <app-button variant="outline" size="md" fullWidth>Cancel</app-button>
+            <app-button variant="primary" size="md" [fullWidth]="true">Set Up Recurring</app-button>
+            <app-button variant="outline" size="md" [fullWidth]="true">Cancel</app-button>
           </div>
         </div>
       </app-tab>

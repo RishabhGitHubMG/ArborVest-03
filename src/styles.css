@@ -83,7 +83,7 @@
 
 @layer utilities {
   .text-muted {
-    @apply text-muted;
+    color: hsl(var(--muted));
   }
 
   .truncate-text {

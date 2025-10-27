@@ -26,20 +26,20 @@ import { CardComponent } from '../components/card';
           <app-form-field
             label="Your Name"
             placeholder="John Doe"
-            required
+            [required]="true"
           />
 
           <app-form-field
             label="Email Address"
             type="email"
             placeholder="your@email.com"
-            required
+            [required]="true"
           />
 
           <app-form-field
             label="Subject"
             placeholder="How can we help?"
-            required
+            [required]="true"
           />
 
           <div>
@@ -63,7 +63,7 @@ import { CardComponent } from '../components/card';
             </label>
           </div>
 
-          <app-button variant="primary" size="md" fullWidth>Send Message</app-button>
+          <app-button variant="primary" size="md" [fullWidth]="true">Send Message</app-button>
         </form>
       </div>
 
@@ -73,7 +73,7 @@ import { CardComponent } from '../components/card';
 
         <app-card size="large" class="mb-4">
           <h3 class="font-semibold text-ink mb-2">📧 Email</h3>
-          <p class="text-muted text-sm mb-2">support@arborvest.com</p>
+          <p class="text-muted text-sm mb-2">support&#64;arborvest.com</p>
           <p class="text-xs text-muted">We typically respond within 24 hours</p>
         </app-card>
 

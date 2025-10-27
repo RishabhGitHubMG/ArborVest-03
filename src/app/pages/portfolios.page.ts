@@ -69,7 +69,7 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
         <app-button
           variant="outline"
           size="md"
-          fullWidth
+          [fullWidth]="true"
           (click)="resetFilters()"
         >
           Reset Filters
@@ -242,8 +242,8 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
     </div>
 
     <div class="mt-6 flex gap-3">
-      <app-button variant="primary" size="md" fullWidth>Invest Now</app-button>
-      <app-button variant="outline" size="md" fullWidth (click)="closeCompareModal()">Close</app-button>
+      <app-button variant="primary" size="md" [fullWidth]="true">Invest Now</app-button>
+      <app-button variant="outline" size="md" [fullWidth]="true" (click)="closeCompareModal()">Close</app-button>
     </div>
   </app-modal>
 </main>

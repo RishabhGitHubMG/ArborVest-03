@@ -198,7 +198,7 @@ import { FormFieldComponent } from '../components/form-field';
           <app-form-field
             label="Monthly Investment"
             type="number"
-            [value]="monthlyInvestment()"
+            [value]="monthlyInvestment().toString()"
             placeholder="\$100"
             (blur)="updateMonthlyInvestment(\$event)"
           />
@@ -211,7 +211,7 @@ import { FormFieldComponent } from '../components/form-field';
                   type="radio"
                   name="portfolio"
                   [checked]="selectedPortfolio() === 'balanced'"
-                  (change)="selectedPortfolio.set('balanced')"
+                  (change)="setSelectedPortfolio('balanced')"
                   class="w-4 h-4"
                 />
                 <span class="text-sm text-ink">Balanced (0.35% fee)</span>
@@ -221,7 +221,7 @@ import { FormFieldComponent } from '../components/form-field';
                   type="radio"
                   name="portfolio"
                   [checked]="selectedPortfolio() === 'growth'"
-                  (change)="selectedPortfolio.set('growth')"
+                  (change)="setSelectedPortfolio('growth')"
                   class="w-4 h-4"
                 />
                 <span class="text-sm text-ink">Growth (0.45% fee)</span>
@@ -232,7 +232,7 @@ import { FormFieldComponent } from '../components/form-field';
           <app-form-field
             label="Investment Period (Years)"
             type="number"
-            [value]="investmentPeriod()"
+            [value]="investmentPeriod().toString()"
             placeholder="10"
             (blur)="updateInvestmentPeriod(\$event)"
           />
@@ -311,5 +311,9 @@ export class HowItWorksPage {
 
   getFeeRate(): number {
     return this.selectedPortfolio() === 'balanced' ? 0.35 : 0.45;
+  }
+
+  setSelectedPortfolio(portfolio: 'balanced' | 'growth') {
+    this.selectedPortfolio.set(portfolio);
   }
 }

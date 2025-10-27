@@ -57,7 +57,7 @@ import { ButtonComponent } from './button';
       <a routerLink="/pricing" (click)="closeMenu()" class="text-ink hover:text-primary transition py-2">Pricing</a>
       <hr class="border-ink/10 my-2" />
       <a routerLink="/auth" (click)="closeMenu()" class="text-ink hover:text-primary transition py-2">Log in</a>
-      <app-button variant="primary" size="md" fullWidth (click)="closeMenu()">Get started</app-button>
+      <app-button variant="primary" size="md" [fullWidth]="true" (click)="closeMenu()">Get started</app-button>
     </nav>
   </div>
 </header>

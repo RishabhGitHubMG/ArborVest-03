@@ -28,8 +28,8 @@ export interface DonutSegment {
           fill="none"
           [attr.stroke]="segment.color"
           stroke-width="20"
-          stroke-dasharray="{{ getSegmentDasharray(i) }}"
-          stroke-dashoffset="{{ getSegmentOffset(i) }}"
+          [attr.stroke-dasharray]="getSegmentDasharray(i)"
+          [attr.stroke-dashoffset]="getSegmentOffset(i)"
           [style.transform]="'rotate(' + getRotation(i) + 'deg)'"
           style="transform-origin: 50% 50%"
         />

@@ -35,7 +35,7 @@ import { CardComponent } from '../components/card';
             type="email"
             placeholder="your@email.com"
             [value]="signupForm.email"
-            required
+            [required]="true"
           />
 
           <app-form-field
@@ -43,7 +43,7 @@ import { CardComponent } from '../components/card';
             type="password"
             placeholder="At least 8 characters"
             [value]="signupForm.password"
-            required
+            [required]="true"
             helper="Use uppercase, lowercase, and numbers"
           />
 
@@ -52,7 +52,7 @@ import { CardComponent } from '../components/card';
             type="password"
             placeholder="Confirm password"
             [value]="signupForm.confirmPassword"
-            required
+            [required]="true"
           />
 
           <div class="flex items-start gap-2">
@@ -69,7 +69,7 @@ import { CardComponent } from '../components/card';
             </label>
           </div>
 
-          <app-button variant="primary" size="md" fullWidth>Create Account</app-button>
+          <app-button variant="primary" size="md" [fullWidth]="true">Create Account</app-button>
 
           <p class="text-center text-muted text-sm">
             Already have an account?
@@ -107,7 +107,7 @@ import { CardComponent } from '../components/card';
             type="email"
             placeholder="your@email.com"
             [value]="loginForm.email"
-            required
+            [required]="true"
           />
 
           <app-form-field
@@ -115,7 +115,7 @@ import { CardComponent } from '../components/card';
             type="password"
             placeholder="Enter your password"
             [value]="loginForm.password"
-            required
+            [required]="true"
           />
 
           <div class="flex items-center justify-between">
@@ -131,7 +131,7 @@ import { CardComponent } from '../components/card';
             <a href="#" class="text-primary hover:underline text-sm">Forgot password?</a>
           </div>
 
-          <app-button variant="primary" size="md" fullWidth>Sign In</app-button>
+          <app-button variant="primary" size="md" [fullWidth]="true">Sign In</app-button>
 
           <p class="text-center text-muted text-sm">
             Don't have an account?

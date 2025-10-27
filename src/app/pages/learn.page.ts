@@ -113,7 +113,7 @@ import { BadgeComponent } from '../components/badge';
           <div class="w-full h-2 bg-bg rounded-full overflow-hidden mb-4">
             <div class="h-full w-1/4 bg-primary rounded-full"></div>
           </div>
-          <app-button variant="primary" size="sm" fullWidth>Continue Course</app-button>
+          <app-button variant="primary" size="sm" [fullWidth]="true">Continue Course</app-button>
         </app-card>
 
         <app-card size="large">
@@ -126,7 +126,7 @@ import { BadgeComponent } from '../components/badge';
           <div class="w-full h-2 bg-bg rounded-full overflow-hidden mb-4">
             <div class="h-full w-0 bg-primary rounded-full"></div>
           </div>
-          <app-button variant="outline" size="sm" fullWidth>Start Course</app-button>
+          <app-button variant="outline" size="sm" [fullWidth]="true">Start Course</app-button>
         </app-card>
       </div>
     </section>

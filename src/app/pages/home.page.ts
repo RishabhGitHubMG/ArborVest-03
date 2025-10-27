@@ -47,8 +47,8 @@ import { MOCK_PORTFOLIOS } from '../models/portfolio.model';
           </div>
 
           <div class="flex gap-3">
-            <app-button variant="primary" size="md" fullWidth>Browse portfolios</app-button>
-            <app-button variant="outline" size="md" fullWidth>Learn investing</app-button>
+            <app-button variant="primary" size="md" [fullWidth]="true">Browse portfolios</app-button>
+            <app-button variant="outline" size="md" [fullWidth]="true">Learn investing</app-button>
           </div>
         </app-card>
       </div>

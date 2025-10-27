@@ -1,4 +1,4 @@
-import { Component, OnInit, signal } from '@angular/core';
+import { Component, OnInit, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ButtonComponent } from '../components/button';
@@ -69,7 +69,7 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
           <div>
             <h2 class="text-h3 text-ink mb-4">Allocation</h2>
             <app-donut-chart
-              [segments]="portfolio.allocations.map(a => ({ label: a.name, value: a.percentage, color: a.color || '#3b82f6' }))"
+              [segments]="allocationSegments()"
               ariaLabel="Portfolio allocation donut chart"
             />
           </div>
@@ -230,7 +230,7 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
               name="type"
               value="one-time"
               [checked]="investmentType() === 'one-time'"
-              (change)="investmentType.set('one-time')"
+              (change)="setInvestmentType('one-time')"
               class="w-4 h-4"
             />
             <span class="text-sm text-ink">One-time investment</span>
@@ -241,7 +241,7 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
               name="type"
               value="recurring"
               [checked]="investmentType() === 'recurring'"
-              (change)="investmentType.set('recurring')"
+              (change)="setInvestmentType('recurring')"
               class="w-4 h-4"
             />
             <span class="text-sm text-ink">Set up recurring investment</span>
@@ -268,8 +268,8 @@ import { MOCK_PORTFOLIOS, Portfolio } from '../models/portfolio.model';
       </app-card>
 
       <div class="flex gap-3 pt-4">
-        <app-button variant="primary" size="md" fullWidth>Confirm Investment</app-button>
-        <app-button variant="outline" size="md" fullWidth (click)="closeInvestModal()">Cancel</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true">Confirm Investment</app-button>
+        <app-button variant="outline" size="md" [fullWidth]="true" (click)="closeInvestModal()">Cancel</app-button>
       </div>
     </div>
   </app-modal>
@@ -284,6 +284,15 @@ export class PortfolioDetailPage implements OnInit {
 
   constructor(private route: ActivatedRoute) {}
 
+  allocationSegments() {
+    if (!this.portfolio) return [];
+    return this.portfolio.allocations.map(a => ({
+      label: a.name,
+      value: a.percentage,
+      color: a.color || '#3b82f6'
+    }));
+  }
+
   ngOnInit() {
     this.route.params.subscribe(params => {
       const slug = params['slug'];
@@ -297,5 +306,9 @@ export class PortfolioDetailPage implements OnInit {
 
   closeInvestModal() {
     this.showInvestModal.set(false);
+  }
+
+  setInvestmentType(type: 'one-time' | 'recurring') {
+    this.investmentType.set(type);
   }
 }

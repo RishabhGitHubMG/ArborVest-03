@@ -20,20 +20,20 @@ import { TabsComponent, TabComponent } from '../components/tabs';
           <app-form-field
             label="First Name"
             [value]="'John'"
-            required
+            [required]="true"
           />
 
           <app-form-field
             label="Last Name"
             [value]="'Doe'"
-            required
+            [required]="true"
           />
 
           <app-form-field
             label="Email"
             type="email"
             [value]="'john@example.com'"
-            required
+            [required]="true"
           />
 
           <app-form-field

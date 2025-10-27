@@ -100,28 +100,28 @@ export class BlogPage {}
         <h3 class="font-semibold text-ink mb-2">Senior Full-Stack Engineer</h3>
         <p class="text-sm text-muted mb-4">San Francisco, CA • Full-time</p>
         <p class="text-sm text-ink mb-4">We're hiring experienced engineers to scale our platform and serve millions of investors.</p>
-        <app-button variant="primary" size="md" fullWidth>Apply Now</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true">Apply Now</app-button>
       </app-card>
 
       <app-card size="large">
         <h3 class="font-semibold text-ink mb-2">Product Manager</h3>
         <p class="text-sm text-muted mb-4">Remote • Full-time</p>
         <p class="text-sm text-ink mb-4">Help us define and build the next generation of investment products.</p>
-        <app-button variant="primary" size="md" fullWidth>Apply Now</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true">Apply Now</app-button>
       </app-card>
 
       <app-card size="large">
         <h3 class="font-semibold text-ink mb-2">Customer Support Specialist</h3>
         <p class="text-sm text-muted mb-4">Remote • Full-time</p>
         <p class="text-sm text-ink mb-4">Help customers achieve their investment goals through excellent support.</p>
-        <app-button variant="primary" size="md" fullWidth>Apply Now</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true">Apply Now</app-button>
       </app-card>
 
       <app-card size="large">
         <h3 class="font-semibold text-ink mb-2">Data Analyst</h3>
         <p class="text-sm text-muted mb-4">Austin, TX • Full-time</p>
         <p class="text-sm text-ink mb-4">Use data to drive product decisions and improve our investing platform.</p>
-        <app-button variant="primary" size="md" fullWidth>Apply Now</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true">Apply Now</app-button>
       </app-card>
     </div>
   </div>
@@ -226,7 +226,7 @@ export class TermsPage {}
 
       <section class="border-t border-ink/10 pt-6">
         <h2 class="text-h3 text-ink mb-3">Contact Us</h2>
-        <p class="text-muted">If you have any questions about this Privacy Policy, please contact us at: privacy@arborvest.com</p>
+        <p class="text-muted">If you have any questions about this Privacy Policy, please contact us at: privacy&#64;arborvest.com</p>
       </section>
     </div>
   </div>

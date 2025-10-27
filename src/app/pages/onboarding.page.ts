@@ -23,21 +23,21 @@ import { FormFieldComponent } from '../components/form-field';
       <h2 class="text-2xl font-bold text-ink mb-2">Welcome to ArborVest!</h2>
       <p class="text-muted mb-6">Let's set up your account in 4 easy steps.</p>
 
-      <app-form-field label="Country/Region" required />
+      <app-form-field label="Country/Region" [required]="true" />
       <select class="input-field w-full mb-6">
         <option selected>United States</option>
         <option>Canada</option>
         <option>UK</option>
       </select>
 
-      <app-form-field label="Currency" required />
+      <app-form-field label="Currency" [required]="true" />
       <select class="input-field w-full mb-6">
         <option selected>USD</option>
         <option>CAD</option>
         <option>GBP</option>
       </select>
 
-      <app-button variant="primary" size="md" fullWidth (click)="nextStep()">Continue</app-button>
+      <app-button variant="primary" size="md" [fullWidth]="true" (click)="nextStep()">Continue</app-button>
     </div>
 
     <!-- Step 2: Risk Profile -->
@@ -66,8 +66,8 @@ import { FormFieldComponent } from '../components/form-field';
       </div>
 
       <div class="flex gap-3">
-        <app-button variant="outline" size="md" fullWidth (click)="prevStep()">Back</app-button>
-        <app-button variant="primary" size="md" fullWidth (click)="nextStep()">Continue</app-button>
+        <app-button variant="outline" size="md" [fullWidth]="true" (click)="prevStep()">Back</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true" (click)="nextStep()">Continue</app-button>
       </div>
     </div>
 
@@ -91,8 +91,8 @@ import { FormFieldComponent } from '../components/form-field';
       </div>
 
       <div class="flex gap-3">
-        <app-button variant="outline" size="md" fullWidth (click)="prevStep()">Back</app-button>
-        <app-button variant="primary" size="md" fullWidth (click)="nextStep()">Continue</app-button>
+        <app-button variant="outline" size="md" [fullWidth]="true" (click)="prevStep()">Back</app-button>
+        <app-button variant="primary" size="md" [fullWidth]="true" (click)="nextStep()">Continue</app-button>
       </div>
     </div>
 
@@ -101,7 +101,7 @@ import { FormFieldComponent } from '../components/form-field';
       <h2 class="text-2xl font-bold text-ink mb-2">You're all set!</h2>
       <p class="text-muted mb-6">Your account is ready. Let's go to your dashboard.</p>
 
-      <app-button variant="primary" size="md" fullWidth>Go to Dashboard</app-button>
+      <app-button variant="primary" size="md" [fullWidth]="true">Go to Dashboard</app-button>
     </div>
   </div>
 </main>

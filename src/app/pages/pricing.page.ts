@@ -73,7 +73,7 @@ import { BadgeComponent } from '../components/badge';
             <input
               type="number"
               [value]="averageBalance()"
-              (input)="averageBalance.set(parseFloat(($event.target as HTMLInputElement).value) || 0)"
+              (input)="onAverageBalanceChange($event)"
               class="input-field w-full"
               placeholder="$5,000"
             />
@@ -84,7 +84,7 @@ import { BadgeComponent } from '../components/badge';
             <input
               type="number"
               [value]="monthlyInvestment()"
-              (input)="monthlyInvestment.set(parseFloat(($event.target as HTMLInputElement).value) || 0)"
+              (input)="onMonthlyInvestmentChange($event)"
               class="input-field w-full"
               placeholder="$100"
             />
@@ -197,5 +197,15 @@ export class PricingPage {
 
   formatCurrency(amount: number): string {
     return amount.toFixed(2);
+  }
+
+  onAverageBalanceChange(event: Event) {
+    const value = parseFloat((event.target as HTMLInputElement).value) || 0;
+    this.averageBalance.set(value);
+  }
+
+  onMonthlyInvestmentChange(event: Event) {
+    const value = parseFloat((event.target as HTMLInputElement).value) || 0;
+    this.monthlyInvestment.set(value);
   }
 }
